@@ -75,7 +75,7 @@
 │  ├─ omacase.html        ← Omakase (Visitor, 로그인 없이 누구나)
 │  ├─ place.html          ← A Place for Today (Visitor, 로그인 없이 누구나)
 │  ├─ blind-date.html     ← Blind Date: 가짜 소개팅 썰 + 상대 4방향 몽타주 (Visitor, 로그인 없이 누구나)
-│  ├─ gamzalingo.html     ← 감자링고: 건축사 분석조닝 암산 퀴즈 30문제 (Visitor, 별명 + 숫자 4자리 회원, 012_gamzalingo.sql)
+│  ├─ gamzalingo.html     ← 감자링고: 건축사 분석조닝 암산 퀴즈 120문제 (Visitor, 별명 + 숫자 4자리 회원, 012·013 sql)
 │  ├─ memo.html           ← 댓글 (Visitor, 누구나 쓰기)
 │  ├─ daylog.html         ← 하루 기록: 캘린더 생활관리 (모바일, 로그인하면 본인 기록만 서버 저장 · 실시간 동기화)
 │  ├─ source/             ← daylog 로고 원본 이미지 (앱에는 줄여서 넣어 둠)
